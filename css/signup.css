@@ -1,0 +1,86 @@
+body {
+	font-family: Arial; 
+	background: #222; 
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 5.5rem 0 0;
+}
+
+.header{
+	width: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	background: #2C3136;
+	padding: 1rem 2rem;
+}
+.header img{
+	width: 10rem;
+}
+
+/* SIGNUP CONTAINER */
+.signup-container {
+	width: 40rem;
+	background: #2C3136;
+	color: #DFE7F2;
+	/* box-shadow: 0 0 5px #555; */
+	padding: 1.5rem;
+	margin: 1.5rem auto;
+	border-radius: 5px;
+}
+
+.signup-container a{
+	color: #80bc26;
+}
+.signup-container a:hover{
+	color: #568C32;
+}
+
+h2{
+	color: #80bc26;
+	font-size: 2rem;
+	margin-bottom: 2.5rem;
+}
+
+input, select { 
+	width: 80%; 
+	padding: 10px; 
+	margin: .5rem 0 1.5rem; 
+}
+select{
+	cursor: pointer;
+}
+#p_img{
+	cursor: pointer;
+}
+
+label {
+	 color: #ddd;
+	 font-weight: bold;
+	 cursor: pointer;
+}
+label span{
+	color: red;
+}
+
+.request-btn {
+	width: 100%;
+	background: #304E53;
+	color: #3BAFBF;
+	font-size: 1rem;
+	border: 1.5px solid #497D74;
+	border-radius: 5px;
+	padding: .8rem 1rem;
+	margin: 1rem 0;
+	cursor: pointer;
+}
+
+.success { 
+	color: green; 
+	margin-bottom: 10px; 
+}
+.error { 
+	color: red;
+	 margin-bottom: 10px; 
+}

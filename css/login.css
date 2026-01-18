@@ -1,0 +1,122 @@
+.login-container {
+	width: 40rem;
+	background: #2C3136;
+	color: #DFE7F2;
+	/* box-shadow: 0 0 5px #555; */
+	padding: 5rem 1.5rem;
+}
+
+.login-container .title{
+	display: flex;
+	align-items: center;
+	text-align: left;
+	color: #fff;
+	border-bottom: 1px solid #555;
+	padding-bottom: 1.5rem;
+	margin-bottom: 2.5rem;
+}
+.login-container .title h2{
+	font-size: 2.5rem;
+	font-weight: 500;
+	margin-bottom: .5rem;
+}
+.login-container .title h6{
+	font-size: 1.2rem;
+}
+.login-container .title i{
+	font-size: 7rem;
+	color: #568C32;
+	margin-right: 1rem;
+}
+
+.admin-access{
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+.admin-access label{
+	font-weight: bold;
+	cursor: pointer;
+}
+.admin-access select{
+	width: 80%;
+	padding: .5rem 1rem;
+	margin: 1rem 0;
+	cursor: pointer;
+}
+
+.input-group {
+	text-align: left;
+	margin-bottom: 1.5rem;
+}
+
+.input-group label{
+	color: #cacaca;
+	display: block;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.input-group input{
+	width: 100%;
+	border: 1px solid #333;
+	outline: none;
+	/* background: #E8F0FE;
+	color: #1C1F22; */
+	background: #1C1F22;
+	color: #E8F0FE;
+	padding: .8rem 1rem;
+	margin: .5rem 0;
+	transition: .3s;
+}
+/* .input-group input:focus{
+	border-color: #80bc26;
+} */
+
+.input-group i{
+	font-size: 2rem;
+	background: #393E45;
+	color: #fff;
+	border-top-left-radius: 5px;
+	border-bottom-left-radius: 5px;
+	margin: 0;
+	padding: .5rem 1rem;
+}
+
+.input-group .div{
+	display: flex;
+	align-items: center;
+}
+
+.login-btn {
+	width: fit-content;
+	background: #304E53;
+	color: #3BAFBF;
+	font-size: 1.5rem;
+	border: 1.5px solid #497D74;
+	border-radius: 5px;
+	padding: .8rem 4rem;
+	margin-top: 2rem;
+	cursor: pointer;
+}
+
+.login-container .btn-div{
+	text-align: right;
+	border-bottom: 1px solid #555;
+	padding-bottom: 3rem;
+}
+
+.login-container .ps{
+	color: #939CA0;
+	text-align-last: left;
+	margin-top: 2.5rem;
+	padding-bottom: 2.5rem;
+	border-bottom: 1px solid #555;
+}
+
+.login-container .ps a{
+	color: #568C32;
+	text-decoration: none;
+}
+.login-container .ps a:hover{
+	color: #80bc26;
+}

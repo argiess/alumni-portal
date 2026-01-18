@@ -1,0 +1,296 @@
+@import url(./style.css);
+
+body{
+	color: #eee;
+	background: #222;
+	font-family: Arial, sans-serif;
+	font-size: 1.5rem;
+	padding: 6.8rem 0 2.5rem;
+}
+
+nav{
+	border-top: 1px solid #636363;
+}
+nav ul{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 5rem;
+	list-style: none;
+	background: #2C3136;
+	padding: 2rem;
+}
+nav ul li{
+	font-size: 1.5rem;
+	font-weight: 500;
+}
+nav ul a, nav i{
+	color: #eee;
+	text-decoration: none;
+	padding-bottom: 5px;
+	transition: color .3s;
+}
+nav a:hover, nav a i:hover, .curr{
+	color: #80bc26;
+	border-bottom: 2.5px solid #80bc26;
+}
+
+/* PROFILE */
+main i{
+	color: #568C32;
+	font-size: 5rem;
+}
+
+.profile-title{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #2C3136;
+	padding: 2.5rem 3.5rem;
+	margin: 2.5rem;
+}
+
+.profile-title .left{
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+}
+
+.left h2{
+	color: #fff;
+	font-size: 2.5rem;
+	font-weight: 500;
+	margin-bottom: 5px;
+}
+.left p{
+	color: #bbb;
+	font-size: 1.3rem;
+	font-weight: 600;
+}
+.right p {
+	color: #80bc26;
+	font-weight: 600;
+}
+
+.resume img {
+	width: 15rem;
+	height: 15rem;        
+	object-fit: cover;    
+	border-radius: 50%; 
+	border: 1.5px solid #568C32;
+	padding: 5px;
+	cursor: pointer;
+	transition: .3s;
+}
+.resume img:hover{
+	padding: 0;
+}
+
+.resume h3{
+	font-size: 2.5rem;
+	font-weight: 500;
+	margin-bottom: 2rem;
+}
+.resume h4{
+	font-size: 1.5rem;
+	font-weight: 600;
+	color: #bbb;
+	margin-bottom: .5rem;
+}
+.resume p{
+	font-size: 1.5rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: darkgray;
+	margin-bottom: 2rem;
+}
+
+.resume{
+	background: #2C3136;
+	padding: 1.5rem 3rem;
+	margin: 2.5rem;
+}
+
+.resume .img{
+	display: flex;
+	justify-content: center;
+	margin-bottom: 2.5rem;
+}
+
+.resume .infos{
+	display: flex;
+	justify-content: space-around;
+}
+
+.edit-btn{
+	padding: 0 3rem;
+	margin-bottom: 2.5rem;
+	float: right;
+}
+.edit-btn a{
+	background: #304E53;
+	color: #3BAFBF;
+	font-size: 1.5rem;
+	border: 1.5px solid #497D74;
+	border-radius: 5px;
+	padding: .8rem 1rem;
+	margin: 1rem 0;
+	text-decoration: none;
+}
+.edit-btn a i{
+	font-size: 1.5rem;
+	color: #3BAFBF;
+}
+
+.update-btn {
+    background: #304E53;
+	color: #3BAFBF;
+	font-size: 1.5rem;
+	border: 1.5px solid #497D74;
+	border-radius: 5px;
+	padding: .8rem 1rem;
+	margin: 1rem 0;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.update-btn:hover {
+    box-shadow: 0 0 5px #3BAFBF;
+}
+
+
+/* EDIT PROFILE */
+.edit-profile-form {
+	max-width: 600px;
+	margin: 50px auto;
+	color: #fff;
+	background-color: #2C3136;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.edit-profile-form h2 {
+	text-align: center;
+	margin-bottom: 25px;
+}
+
+form label {
+	display: block;
+	margin-top: 15px;
+	font-weight: 600;
+	color: #eee;
+	cursor: pointer;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="date"],
+form input[type="file"],
+form select {
+	width: 100%;
+	padding: 10px 14px;
+	margin-top: 6px;
+	margin-bottom: 6px;
+	border: 1px solid #ccc;
+	font-size: 15px;
+	background-color: #fafafa;
+	transition: border-color 0.3s ease;
+}
+
+form input:focus,
+form select:focus {
+	outline: none;
+}
+
+.update-btn {
+	margin-top: 30px;
+	width: 100%;
+	background-color: #3BAFBF;
+	color: white;
+	padding: 12px;
+	font-size: 16px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.update-btn:hover {
+	background-color: #3BAFBF;
+}
+
+/* POST */
+.feed-section {
+	max-width: 700px;
+	margin: 30px auto;
+	padding: 0 15px;
+  }
+  
+  .feed-section h2 {
+	font-size: 2rem;
+	margin-bottom: 20px;
+  }
+  
+  .feed-card {
+	background: white;
+	border-radius: 16px;
+	padding: 20px;
+	margin-bottom: 20px;
+	box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+	transition: transform 0.3s ease;
+  }
+  
+  .feed-card:hover {
+	transform: translateY(-3px);
+  }
+  
+  .feed-card h3 {
+	margin-top: 0;
+	font-size: 1.5rem;
+  }
+  
+  .feed-card .meta {
+	font-size: 1.5rem;
+	color: #666;
+	margin-top: 10px;
+  }
+  
+  .tag {
+	display: inline-block;
+	font-size: 1rem;
+	font-weight: bold;
+	background: #eee;
+	color: #444;
+	padding: 4px 10px;
+	border-radius: 12px;
+	margin-bottom: 10px;
+  }
+  
+  .tag.job {
+	background-color: #d4f1f4;
+	color: #0077b6;
+  }
+  
+  .tag.event {
+	background-color: #ffe1e1;
+	color: #d00000;
+  }
+  
+.btn-apply {
+	display: inline-block;
+	margin-top: 10px;
+	padding: 8px 16px;
+	background-color: #3478f6;
+	color: white;
+	text-decoration: none;
+	border-radius: 6px;
+}
+.btn-apply:hover {
+	background-color: #235bc9;
+}
+
+.feed-section p{
+	color: #222;
+}
+
